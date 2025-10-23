@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="box-large">
+                <input type="text"  id="BtnCity" placeholder="Digite o nome da cidade">
+                <img src="/assets/magnifier.png" alt="Pesquisa" onclick="pesquisarCidade()" id="img-pesquisa">
+
+            </div>
+            <h2 id="nomeCidade"></h2>
+            <h2 id="temperatura"></h2>
+            <h2 id="umidade"></h2>
+            <div class="box-small">
+                <h2 id="previsao"></h2>
+                <img src="assets/climate-change.png" alt="img-icone" id="img-icone">
+            </div>
+
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
